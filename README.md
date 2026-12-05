@@ -2,8 +2,10 @@
 
 Murlet is a free, native network video recorder for macOS. It records
 your security cameras and understands what's happening, entirely on your
-Mac. This repository hosts Murlet's releases, issue tracker, and
-discussions.
+Mac.
+
+This repository hosts Murlet's releases, issue tracker, and discussions.
+Murlet is not open source.
 
 More at [murlet.com](https://murlet.com).
 
@@ -16,6 +18,8 @@ More at [murlet.com](https://murlet.com).
 [Download the latest release](https://github.com/murletapp/murlet-releases/releases/latest)
 
 Requires an Apple silicon Mac running macOS 15 (Sequoia) or later.
+Works with any camera that has an RTSP stream, which covers most IP
+cameras; see [camera compatibility](https://murlet.com/cameras/).
 
 ## Bugs and support
 
